@@ -19,6 +19,7 @@ class DisplaySwitch < Formula
 
   service do
     run [opt_bin/"display_switch"]
+    keep_alive true
   end
 
   test do
